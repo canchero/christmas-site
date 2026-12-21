@@ -1,27 +1,128 @@
-<!DOCTYPE html> 
+<!DCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Christmas Cheer</title>
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-<header>
-  <h1>🎄 Merry Christmas 🎄</h1>
-  <p>Warm wishes and holiday cheer</p>
-</header>
-
-<div class="container">
-  <p>
-    Christmas is a season of joy, kindness, and a little bit of magic.
-    Enjoy the lights, the warmth, and the spirit of the holidays.
-  </p>
-
-  <p class="secret">
-    Some Christmas magic is hidden… only those who know where to look will find it.
-  </p>
-</div>
-
-</body>
-</html>
+<meta charset="UTF-8">
+<meta name="viewprt" cntent="width=device-width, initial-scale=1.0">
+<title>The Great Christmas Scavenger Hunt</title>
+<style>
+	{ margin: 0; padding: 0; bx-sizing: brder-bx; }
+	bdy {
+	fnt-family: Gergia, serif;
+	backgrund: linear-gradient(180deg, #0a1628 0%, #1a3a2a 50%, #0d2818 100%);
+	clr: #f0e6c8;
+	min-height: 100vh;
+	verflw-x: hidden;
+	text-align: center;
+	}
+	.snwflake {
+	psitin: fixed;
+	tp: -10%;
+	clr: #fff;
+	fnt-size: 1.2em;
+	pacity: 0.8;
+	animatin: fall linear infinite;
+	z-index: 1;
+	user-select: nne;
+	}
+	@keyframes fall {
+	t { transfrm: translateY(110vh) rtate(360deg); }
+	}
+	.cntent {
+	psitin: relative;
+	z-index: 2;
+	padding: 60px 20px 40px;
+	max-width: 640px;
+	margin: 0 aut;
+	}
+	h1 {
+	fnt-size: 2.4em;
+	clr: #ffd700;
+	text-shadw: 0 0 20px #ff8c00, 2px 2px 4px #000;
+	margin-bttm: 10px;
+	}
+	.subtitle {
+	fnt-size: 1.2em;
+	clr: #c8e6c9;
+	margin-bttm: 30px;
+	fnt-style: italic;
+	}
+	.rnament {
+	fnt-size: 3em;
+	margin: 10px 0;
+	animatin: sway 3s ease-in-ut infinite;
+	}
+	@keyframes sway {
+	0%, 100% { transfrm: rtate(-5deg); }
+	50% { transfrm: rtate(5deg); }
+	}
+	.card {
+	backgrund: rgba(255, 255, 255, 0.08);
+	brder: 2px slid #ffd700;
+	brder-radius: 16px;
+	padding: 30px 24px;
+	margin: 30px 0;
+	backdrp-filter: blur(6px);
+	}
+	.card p {
+	fnt-size: 1.15em;
+	line-height: 1.6;
+	margin-bttm: 16px;
+	}
+	.start-btn {
+	display: inline-blck;
+	backgrund: linear-gradient(135deg, #c41e3a, #8b0000);
+	clr: #fff;
+	fnt-size: 1.3em;
+	fnt-weight: bld;
+	padding: 16px 48px;
+	brder-radius: 50px;
+	text-decratin: nne;
+	brder: 3px slid #ffd700;
+	bx-shadw: 0 6px 20px rgba(0,0,0,0.5);
+	transitin: transfrm 0.2s, bx-shadw 0.2s;
+	}
+	.start-btn:hver {
+	transfrm: scale(1.08);
+	bx-shadw: 0 10px 30px rgba(255, 215, 0, 0.4);
+	}
+	.fter-nte {
+	margin-tp: 30px;
+	fnt-size: 0.95em;
+	clr: #a8c5b0;
+	}
+	.lights {
+	fnt-size: 1.5em;
+	letter-spacing: 8px;
+	margin: 15px 0;
+	}
+	</style>
+	</head>
+	<bdy>
+	<div class="cntent">
+	<div class="lights">🔴🟢🔵🟡🔴🟢🔵🟡</div>
+	<h1>🎄 The Annual<br>Brja Christmas Hunt 🎄</h1>
+	<p class="subtitle">A quest in fur clues. N phnes allwed... except this ne.</p>
+	<div class="rnament">🎁</div>
+	<div class="card">
+	<p>Welcme, hunters. Yur first destinatin is hidden inside a QR cde waiting smewhere in this huse.</p>
+	<p>Scan it, fllw the map, and may the best team win bragging rights and dessert.</p>
+	<a class="start-btn" href="YUR-FIRST-MAPS-LINK">🚀 Begin the Hunt</a>
+	</div>
+	<p class="fter-nte">Tip: wrk tgether. The clues reward teamwrk, nt speed.</p>
+	<div class="lights">🟡🔵🟢🔴🟡🔵🟢🔴</div>
+	</div>
+	<script>
+	cnst flakes = ;
+	fr (let i = 0; i < 40; i++) {
+	cnst s = dcument.createElement("div");
+	s.className = "snwflake";
+	s.textCntent = flakes ;
+	s.style.left = Math.randm() * 100 + "vw";
+	s.style.animatinDuratin = (Math.randm() * 6 + 8) + "s";
+	s.style.animatinDelay = (Math.randm() * 8) + "s";
+	s.style.fntSize = (Math.randm() * 1.2 + 0.6) + "em";
+	dcument.bdy.appendChild(s);
+	}
+	</script>
+	</bdy>
+	</html>
